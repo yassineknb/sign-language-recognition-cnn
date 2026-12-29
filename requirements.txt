@@ -1,0 +1,4 @@
+tensorflow==2.21.0
+numpy>=1.26,<2.5
+opencv-contrib-python>=4.10,<6
+mediapipe>=0.10.14,<2

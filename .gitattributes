@@ -1,0 +1,6 @@
+*.bat text eol=crlf
+*.py text eol=lf
+*.keras binary
+*.npy binary
+*.task binary
+*.ipynb text eol=lf
